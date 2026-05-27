@@ -6,7 +6,7 @@ A React Native Expo app that compiles for both mobile and web.  We are using the
 
 ```bash
 npm i
-npm web
+npm run web
 ```
 
 ## Challenge
